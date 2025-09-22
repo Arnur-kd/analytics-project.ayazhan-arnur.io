@@ -1,2 +1,3 @@
-# analytics-project.ayazhan-arnur.io
-My first project
+# Functional Shop Analytics
+
+Учебный проект: функциональный интернет-магазин с аналитикой.
